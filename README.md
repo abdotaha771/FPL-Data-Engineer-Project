@@ -27,6 +27,28 @@ The project uses these source files:
 | `players.csv` | Player identity and team information |
 | `teams.csv` | Team identity and names |
 
+### Historical match-result corrections
+
+I found incorrect match results in the FPL Core Insights source for these
+fixtures and corrected them in this project's historical `matches.csv`
+snapshots:
+
+**2024-2025**
+
+- Arsenal vs Newcastle United
+- Chelsea vs Liverpool
+- Leicester City vs Liverpool
+- Liverpool vs Arsenal
+- Newcastle United vs Manchester United
+
+**2025-2026**
+
+- Liverpool vs Manchester United
+
+The ingestion guide covers the current-season loader; these historical
+corrections are recorded in the corresponding files under
+`data/previous seasons/`.
+
 Source:
 [FPL Core Insights](https://github.com/olbauday/FPL-Core-Insights/tree/main/data/2026-2027/By%20Tournament/Premier%20League)
 

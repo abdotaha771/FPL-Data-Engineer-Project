@@ -69,6 +69,10 @@ The cache is excluded from Git. A normal run downloads only changed files.
 When multiple cached gameweeks contain the same key, the value read later
 wins. This allows corrected upstream rows to replace stale rows.
 
+Known corrections to historical match results are documented in the
+[project README](../../../README.md); they are reflected in the historical
+season snapshots and are separate from this `2026-2027` loader.
+
 ### Full refresh
 
 Use `--full-refresh` when the cache or manifest should be ignored and every
