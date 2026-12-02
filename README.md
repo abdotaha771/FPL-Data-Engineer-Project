@@ -16,6 +16,12 @@ It includes incremental ingestion, Databricks Unity Catalog Volume storage,
 dbt Bronze/Silver/Gold layers, Apache Airflow orchestration, and data quality
 tests for keys and relationships.
 
+## Next step: Premier League dashboard
+
+The next step is to build a dashboard on top of this data engineering
+platform. The dashboard is maintained in a separate companion repository:
+[Premier League Advanced Dashboard](https://github.com/abdotaha771/premier-league-advanced-dashboard-project).
+
 ## Data view
 
 The project uses these source files:
